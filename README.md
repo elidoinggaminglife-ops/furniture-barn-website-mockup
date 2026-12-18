@@ -8,7 +8,6 @@ A redesign concept for [thefurniturebarn.net](https://thefurniturebarn.net), a f
 | --- | --- |
 | `index.html` | The mockup: one self-contained page (styles, script and logo all inside). Open it in any browser. |
 | `screenshots/` | Desktop, phone and full-page screenshots for showing it offline. |
-| `talking-points.md` | One-page notes for the in-person pitch. |
 
 ## Highlights
 
